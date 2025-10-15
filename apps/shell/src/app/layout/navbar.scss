@@ -1,0 +1,14 @@
+.shell-nav {
+  background: green;
+  .navbar-brand {
+    font-weight: 700;
+    .accent { color: var(--accent); }
+  }
+  .nav-link { 
+    color: rgba(255,255,255,0.95) !important; 
+    cursor: pointer;
+  }
+  .nav-link:hover{
+    background-color: rgba(209, 216, 216,0.1);
+  }
+}

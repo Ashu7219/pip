@@ -1,0 +1,60 @@
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.leaflet-container .leaflet-marker-icon,
+.leaflet-container .leaflet-marker-shadow {
+  image-rendering: -webkit-optimize-contrast;
+}
+
+
+.hero-section {
+  background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+}
+.search-card { max-width: 720px; }
+
+/* Scene taxi animation */
+.scene {
+  position: relative;
+  height: 120px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.road {
+  position:absolute;
+  left:0;
+  right:0;
+  height:10px;
+  background:#e9ecef;
+  bottom:36px;
+  border-radius:6px;
+}
+.taxi {
+  position: absolute;
+  bottom: 36px;
+  left: 150px;
+  animation: drive 5s linear infinite;
+  width: 130px;
+}
+
+@keyframes drive {
+  0% { transform: translateX(-120%); }
+  50% { transform: translateX(60%); }
+  100% { transform: translateX(120%); }
+}
+
+.map-block { height: 420px; }
+
+.status-dot { width:10px; height:10px; border-radius:50%; }
+
+/* small responsive tweaks */
+@media (max-width: 767px) {
+  .taxi { animation-duration: 5s; }
+  .map-block { height: 320px; }
+}

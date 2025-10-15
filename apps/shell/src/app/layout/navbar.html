@@ -1,0 +1,45 @@
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark shell-nav">
+  <div class="container">
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+            aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+
+        @if (!auth.isAuthenticated()) {
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/login" appCloseNav>Login</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" routerLink="/register" appCloseNav>Register</a>
+          </li>
+        } @else {
+          @if (auth.user()?.role === 'owner' || auth.user()?.role === 'admin') {
+            <li class="nav-item">
+              <a class="nav-link" routerLink="/owner" appCloseNav>Owner</a>
+            </li>
+          }
+
+          @if (auth.user()?.role === 'passenger' || auth.user()?.role === 'admin' || auth.user()?.role === 'owner') {
+            <li class="nav-item">
+              <a class="nav-link" routerLink="/passenger" appCloseNav>Passenger</a>
+            </li>
+          }
+
+          @if (auth.user()?.role === 'admin') {
+            <li class="nav-item">
+              <a class="nav-link" routerLink="/admin" appCloseNav>Admin</a>
+            </li>
+          }
+
+          <li class="nav-item">
+            <a class="nav-link" (click)="logout()">Logout</a>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</nav>

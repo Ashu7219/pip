@@ -1,0 +1,63 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin One",
+      "email": "akshay@taxi.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "68b3",
+      "name": "akshay1",
+      "email": "akshay1@admin.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": "d41c",
+      "name": "admin exp",
+      "email": "admin@admin.com",
+      "password": "123456",
+      "role": "admin"
+    }
+  ],
+  "taxis": [
+    {
+      "id": "1",
+      "ownerId": 2,
+      "plate": "MH-01-AB-1234",
+      "model": "abc",
+      "status": "active",
+      "color": "midnight"
+    },
+    {
+      "id": "2",
+      "ownerId": 2,
+      "plate": "KA-02-CD-5678",
+      "model": "Maruti Dzire",
+      "status": "active",
+      "color": "sunrise"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "1",
+      "taxiId": 1,
+      "passengerId": 3,
+      "from": "MG Road",
+      "to": "Airport",
+      "status": "completed",
+      "time": "2025-09-01T10:00:00Z"
+    }
+  ],
+  "banners": [
+    {
+      "id": "1",
+      "title": "Spring Offers",
+      "subtitle": "Up to 20% off",
+      "image": "",
+      "active": true
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+<div class="container-fluid bg-light hero-section py-4">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-md-6 order-2 order-md-1">
+        <h1 class="display-6 mb-3">Ride Smart. Ride Safe.</h1>
+        <p class="lead text-muted">Book taxis in seconds — quick pickups, live tracking and secure payments.</p>
+
+        <div class="card shadow-sm mt-4 search-card">
+          <div class="card-body">
+            <form (submit)="$event.preventDefault(); onRequestRide()">
+              <div class="row g-2 align-items-center">
+                <div class="col-sm-5">
+                  <label class="form-label small mb-1 text-muted">Pickup</label>
+                  <input class="form-control" placeholder="Enter pickup location" #pickupInput (change)="onSearchPickup(pickupInput.value)" />
+                </div>
+                <div class="col-sm-5">
+                  <label class="form-label small mb-1 text-muted">Drop</label>
+                  <input class="form-control" placeholder="Enter destination" />
+                </div>
+                <div class="col-sm-2 d-grid">
+                  <button class="btn btn-primary btn-block mt-4" type="submit">Book</button>
+                </div>
+              </div>
+            </form>
+            <div class="mt-3 small text-muted">Estimated arrival: <strong>3-6 mins</strong></div>
+          </div>
+        </div>
+
+        <div class="mt-3 d-flex gap-2">
+          <button class="btn btn-outline-secondary btn-sm">Schedule</button>
+          <button class="btn btn-outline-secondary btn-sm">Past rides</button>
+        </div>
+      </div>
+
+      <!-- <div class="col-md-6 order-1 order-md-2 text-center hero-animation-col">
+        <div class="scene">
+          <div class="road"></div>
+          <div class="taxi" aria-hidden="true">
+            <svg width="96" height="48" viewBox="0 0 96 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="6" y="18" width="85" height="18" rx="3" fill="#FFC107" />
+              <rect x="10" y="6" width="55" height="18" rx="3" fill="#FFEB3B" />
+              <circle cx="26" cy="40" r="4" fill="#333" />
+              <circle cx="66" cy="40" r="4" fill="#333" />
+            </svg>
+          </div>
+        </div>
+
+        <small class="d-block mt-3 text-muted">Tap on the map to select pickup</small>
+      </div> -->
+    </div>
+  </div>
+</div>
+
+<div class="container my-4">
+  <div class="row">
+    <!-- <div class="col-lg-8 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-body p-0">
+          <div id="homeMap" class="map-block"></div>
+        </div>
+      </div>
+    </div> -->
+
+    <div class="col-lg-4">
+      <div class="card shadow-sm mb-3">
+        <div class="card-body">
+          <h5 class="card-title">Available Cars Nearby</h5>
+          <p class="small text-muted">Live positions & ETA</p>
+          <ul class="list-unstyled">
+            <li class="d-flex align-items-center py-2">
+              <div class="status-dot bg-success me-2"></div>
+              <div>
+                <div class="fw-bold">Sedan</div>
+                <div class="small text-muted">2 min away</div>
+              </div>
+            </li>
+            <li class="d-flex align-items-center py-2">
+              <div class="status-dot bg-warning me-2"></div>
+              <div>
+                <div class="fw-bold">Mini</div>
+                <div class="small text-muted">5 min away</div>
+              </div>
+            </li>
+          </ul>
+
+          <hr />
+          <div class="d-grid">
+            <button class="btn btn-outline-primary">View Ride History</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card shadow-sm">
+        <div class="card-body small text-muted">
+          <h6>Safety & Hygiene</h6>
+          <p>Drivers wear masks. Cashless payments supported.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
